@@ -1,0 +1,30 @@
+name: Error, wrong trace or objection to the method
+description: A sentence in the record is wrong, a trace leads to the wrong source, a script fails, or the method has a fault. Also the place to suggest a paper or a check for a follow-up.
+title: "Record: "
+labels: ["record"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Point to the exact place. Errors are checked the day they are seen, and objections to the method are answered in the public record. Readers cannot add papers or checks to the study's list; a fault found in the code, a tolerance or a trace leads to a dated correction. Please say nothing about anyone's intent, competence or honesty, and discuss no individual.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and section or line, at which commit.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: What the record says, and what you find instead.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: The link, page, passage or error output that shows it. For a trace, quote the report's passage briefly and give its location.
+    validations:
+      required: true

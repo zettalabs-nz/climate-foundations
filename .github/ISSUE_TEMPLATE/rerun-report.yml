@@ -1,0 +1,45 @@
+name: Rerun report
+description: You reran a step of this study and want to report what came out, whether it agrees or differs.
+title: "Rerun: "
+labels: ["reader report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        State what was done and what was obtained. A result that differs is a useful report: give the numbers side by side. Please say nothing about anyone's intent, competence or honesty, and discuss no individual. A reader's result is used only after the study has rerun it from the steps given here; until then it is recorded as a reader's report.
+  - type: input
+    id: step
+    attributes:
+      label: Step
+      description: Which step, as the README or a log entry names it, and at which commit of this repository.
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Commands
+      description: The exact commands, in order.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Machine and software
+      description: Operating system, Python version, package versions, and anything else the result could depend on.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs and their checksums
+      description: Where each input file came from, the date of download, and its SHA-256. Say if a checksum differs from the one in this repository.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What came out
+      description: Your numbers, beside the numbers in the record. Remove private paths and user names from pasted output.
+    validations:
+      required: true

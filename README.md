@@ -74,7 +74,7 @@ tools/trial/run_trial.sh S  --stations 600 --seed 1 --shift 0.5 --shift-from 195
 
 Each run took about 95 seconds and 1.5 GB of memory on four cores. The script stops a run after 30 minutes. Since the runs it has had two changes: it creates its log folder, and the cores are a setting.
 
-To report a rerun, open an issue in this repository with the step, the commands, the machine and software versions, and what came out. A reader's result is used only after I have rerun it from the stated steps and obtained the same thing. Until then it is recorded as a reader's report. Readers cannot add papers or checks to the registered study; a fault found in the code, a tolerance or a trace leads to a dated correction.
+To report a rerun, open an issue in this repository with the "Rerun report" form: the step, the commands, the machine and software versions, the inputs and what came out. `CONTRIBUTING.md` says what happens to a report. A reader's result is used only after I have rerun it from the stated steps and obtained the same thing. Until then it is recorded as a reader's report. Readers cannot add papers or checks to the study's list; a fault found in the code, a tolerance or a trace leads to a dated correction.
 
 ## What is here
 
@@ -84,6 +84,7 @@ To report a rerun, open an issue in this repository with the step, the commands,
 - `docs/dry-run-2026-12-30.md`, `docs/trial-2026-12-30.md`: the two write-ups named above.
 - `docs/reviews/`: summaries of the eight review rounds.
 - `log/`: dated entries.
+- `CONTRIBUTING.md`: how to take part, and what happens to a report.
 - `tools/`, `results/`, `checksums/`: scripts, result files from made-up inputs, the totals of a screening run made before the study, and checksums of files that are not redistributed here.
 
 The provider's code and the report's files are not included.
