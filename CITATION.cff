@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this protocol, its code or its results, please cite it as below."
+title: "Climate foundations: an open reproduction of foundational climate papers"
+type: software
+authors:
+  - family-names: Novikov
+    given-names: Alexey
+    affiliation: ZettaLabs
+    orcid: "https://orcid.org/0009-0000-3014-4724"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/zettalabs-nz/climate-foundations"
+url: "https://zettalabs.co.nz"
+keywords:
+  - reproducibility
+  - open science
+  - climate
+  - pre-registration
