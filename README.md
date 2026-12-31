@@ -37,7 +37,7 @@ Findings are about numbers and files, worded as what was done and what was obtai
 
 ## Where it stands
 
-- The stage 1 protocol is draft 0.15 (`docs/protocol.md`). It has no date stamp and binds nothing yet.
+- The stage 1 protocol is draft 0.16 (`docs/protocol.md`). It has no date stamp and binds nothing yet.
 - AI reviewers read the drafts in eight rounds (`docs/reviews/`). No human specialist has reviewed the protocol.
 - A first rule for choosing papers, by keywords, was run on the report's reference files and failed (`docs/dry-run-2026-12-30.md`). It was replaced by tracing each headline number to the works the report cites for it.
 - The first pilot's public code was run on made-up inputs with a known answer planted in them (`docs/trial-2026-12-30.md`). That says nothing about the real record.
