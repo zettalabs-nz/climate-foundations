@@ -73,7 +73,7 @@ The 152 numbers are 143 for the 37 papers of the draft list and 9 for the three 
 | Papers of the draft list (37) | 8 | 3 | 4 | 3 | 6 | 2 | 4 | 1 | 1 | 0 | 5 |
 | Pilot papers (3) | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 
-Nine of the 40 papers have no headline number in their abstract. For those the protocol's series number is used.
+Nine of the 40 papers have no headline number that both labellers list: for eight neither lists any, and for one (row 30) one labeller lists three and the other none. For those the protocol's series number is used.
 
 ## Comparison with the sample of the earlier screening run
 
