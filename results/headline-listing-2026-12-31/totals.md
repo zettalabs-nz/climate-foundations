@@ -2,7 +2,7 @@
 
 Counted from the project's result files on 2026-12-31. These totals are the source of the figures in the log entry of 2026-12-31. No paper's data was opened to produce them: the labellers read abstracts only, and the deposit lookup read the papers' own pages and public catalogues.
 
-The papers are not named here. The draft list of papers has not been released yet; the per-paper lists of numbers and the identifiers compared are kept by the project and will be published with the list.
+The papers are not named here. The draft list of papers has not been released yet; the per-paper lists of numbers and the identifiers compared are kept by the project until the list is released.
 
 ## The three listings
 

@@ -24,4 +24,4 @@ That is 319 different files and 207,372 sequences. The sequences in the five sto
 - Random-seed index: number streams made from randomly drawn seeds that nobody would have typed. A match against it can only be chance.
 - Sample: 200 records drawn at random from the Zenodo datasets that contain a CSV file and match the search word "climate". Records whose title, keywords or description mention people as subjects were left out.
 
-The result files and the ids of the sampled records are kept by the project and are not published. Whether the sample holds data of a paper on the study's list has not been checked.
+The result files and the ids of the sampled records are kept by the project and are not published. Whether the sample holds data of a paper on the study's list was checked on 31 December 2026: see `results/headline-listing-2026-12-31/totals.md`.
